@@ -31,10 +31,10 @@ Au premier lancement, le programme demande d'enregistrer son budget et sa devise
 Python, avec Visual Studio Code. Notions mises en pratique :
 
 - variables et données
-- boucles `while True` et `with`
-- fonctions (`def`) et `return`
-- gestion des erreurs (`try` / `except`)
-- conditions (`if` / `elif` / `else`)
+- boucles "while True" et "with"
+- fonctions ("def") et "return"
+- gestion des erreurs ("try" / "except")
+- conditions ("if" / "elif" / "else")
 - lecture et écriture de fichiers
 
 ## Ce que j'ai appris
